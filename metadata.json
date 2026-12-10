@@ -1,0 +1,8 @@
+{
+  "name": "STRIDELINE",
+  "description": "Modern performance running, court, trail, and lifestyle footwear storefront with persistent cart, wishlist, and checkout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
